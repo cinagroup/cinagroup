@@ -1,7 +1,7 @@
 {
   "version": 1,
   "policy": "immutable_historical_archive",
-  "count": 543,
+  "count": 544,
   "records": [
     {
       "slug": "ai-news-briefing-2026-03-20",
@@ -2717,6 +2717,11 @@
       "slug": "ai-news-briefing-2026-12-07-18",
       "sourcePath": "src/data/post/ai-news-briefing-2026-12-07-18.md",
       "sha256": "1fa61337e58b1aba16b2b9d1585d83c5eca82758aad8157be7cd83172d4ee900"
+    },
+    {
+      "slug": "ai-news-briefing-2026-12-08-06",
+      "sourcePath": "src/data/post/ai-news-briefing-2026-12-08-06.md",
+      "sha256": "6e74271cd99aadc903ec012f07034b0cb1a4de2d37cd0d0098aafa50d864cc71"
     }
   ]
 }
